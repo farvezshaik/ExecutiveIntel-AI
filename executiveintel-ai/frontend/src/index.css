@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-mulberry: #442B42;
+    --color-muted-plum: #654760;
+    --color-champagne-sand: #EDE1D2;
+    --color-soft-almond: #F5EBE0;
+    --color-dusty-lavender: #E7DCE9;
+    --color-eucalyptus: #285C56;
+    --color-burnt-copper: #BC6E58;
+    --color-antique-gold: #C6A779;
+    --color-sage-mist: #D6E2D8;
+    --color-deep-aubergine: #352334;
+  }
+
+  body {
+    background-color: var(--color-soft-almond);
+    color: var(--color-mulberry);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Custom Luxury Gradients & Ambient Effects */
+.bg-ambient-radial {
+  background: radial-gradient(circle at 50% 0%, rgba(231, 220, 233, 0.45) 0%, rgba(245, 235, 224, 0.8) 70%, #F5EBE0 100%);
+}
+
+.bg-mulberry-gradient {
+  background: linear-gradient(135deg, #442B42 0%, #352334 50%, #285C56 100%);
+}
+
+.bg-hero-glow {
+  background: radial-gradient(circle at 70% 30%, rgba(200, 168, 183, 0.25) 0%, rgba(245, 235, 224, 0) 60%);
+}
+
+.bg-eucalyptus-gradient {
+  background: linear-gradient(135deg, #285C56 0%, #1e4541 100%);
+}
+
+.border-subtle-champagne {
+  border-color: rgba(237, 225, 210, 0.7);
+}
+
+.border-subtle-mulberry {
+  border-color: rgba(68, 43, 66, 0.12);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5EBE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8A8B7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A69487;
+}
+
+/* Print Styles for PDF Export */
+@media print {
+  nav, .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .print-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+  }
+}
